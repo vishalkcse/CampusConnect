@@ -1,0 +1,19 @@
+{
+  "name": "CampusConnect-root",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "concurrently \"npm run start-frontend\" \"npm run start-gateway\" \"npm run start-auth\" \"npm run start-event\" \"npm run start-notification\" \"npm run start-leaderboard\" \"npm run start-settings\"",
+    "start-frontend": "cd frontend && npm run dev",
+    "start-gateway": "cd backend/gateway && npm run dev",
+    "start-auth": "cd backend/auth-service && npm run dev",
+    "start-event": "cd backend/event-service && npm run dev",
+    "start-notification": "cd backend/notification-service && npm run dev",
+    "start-leaderboard": "cd backend/leaderboard-service && npm run dev",
+    "start-settings": "cd backend/settings-service && npm run dev",
+    "install-all": "npm install concurrently && cd frontend && npm install && cd ../backend/gateway && npm install && cd ../auth-service && npm install && cd ../event-service && npm install && cd ../notification-service && npm install && cd ../leaderboard-service && npm install && cd ../settings-service && npm install"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+
